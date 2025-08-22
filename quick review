@@ -1,0 +1,16 @@
+# Setting Up Infrastructure
+Creating EC2 Instance: We'll start by launching an EC2 instance to serve as our computing environment.
+Configuring AWS CLI: Learn how to configure the AWS Command Line Interface for seamless interaction with AWS services.
+Creating AWS Rekognition Collection: We'll create a Rekognition collection to store and manage face data effectively.
+Cloning GitHub Repository: Get hands-on with cloning a GitHub repository containing essential resources for our project.
+
+# Configuring Core Components
+Creating S3 Bucket: Set up an S3 bucket to store images and other resources.
+Creating DynamoDB Table: Learn how to create a DynamoDB table to store metadata and other relevant information.
+Creating Lambda Function: Discover the process of creating a Lambda function and configuring an S3 bucket as a trigger.
+
+# Implementing Facial Recognition
+Uploading Images to S3: Upload images to the S3 bucket, triggering the Lambda function to generate face prints.
+Generating Face Prints: Witness the Lambda function in action as it generates face prints of uploaded images.
+Storing Face Prints in DynamoDB: Explore how face prints are uploaded to the DynamoDB table for efficient storage and retrieval.
+Running Web Application with Docker: Finally, we'll deploy a web application using Docker, showcasing the integration of our Facial Recognition System into a user-friendly interface.
